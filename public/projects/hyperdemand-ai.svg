@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b17"/>
+      <stop offset="100%" stop-color="#0d152a"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="55%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="220" height="675" fill="#090e1d" stroke="#1e293b" stroke-width="1"/>
+  <rect x="28" y="34" width="36" height="36" rx="10" fill="#2563eb" fill-opacity="0.2" stroke="#3b82f6" stroke-width="1.5"/>
+  <path d="M38 56 L46 44 L52 52 L56 46" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="58" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700">HyperDemand</text>
+
+  <rect x="18" y="102" width="184" height="42" rx="10" fill="#1d4ed8" fill-opacity="0.22" stroke="#3b82f6" stroke-opacity="0.4"/>
+  <text x="42" y="128" fill="#93c5fd" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Demand Forecast</text>
+  <text x="42" y="176" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Stock Alerts</text>
+  <text x="42" y="220" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Seasonal Trends</text>
+  <text x="42" y="264" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Store SKUs</text>
+
+  <!-- Header -->
+  <rect x="252" y="28" width="420" height="42" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <text x="276" y="54" fill="#64748b" font-family="system-ui, sans-serif" font-size="14">Search product SKUs or category...</text>
+  <rect x="978" y="28" width="190" height="42" rx="21" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.4"/>
+  <circle cx="1002" cy="49" r="5" fill="#10b981"/>
+  <text x="1018" y="54" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Rule Engine Active</text>
+
+  <!-- KPI Row -->
+  <rect x="252" y="96" width="218" height="108" rx="16" fill="#0f172a" stroke="#1e293b"/>
+  <text x="274" y="128" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">Tracked SKUs</text>
+  <text x="274" y="176" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="34" font-weight="700">428</text>
+
+  <rect x="488" y="96" width="218" height="108" rx="16" fill="#0f172a" stroke="#1e293b"/>
+  <text x="510" y="128" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">Optimal Stock</text>
+  <text x="510" y="176" fill="#34d399" font-family="system-ui, sans-serif" font-size="34" font-weight="700">91.4%</text>
+
+  <rect x="724" y="96" width="218" height="108" rx="16" fill="#0f172a" stroke="#1e293b"/>
+  <text x="746" y="128" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">Low Stock Alerts</text>
+  <text x="746" y="176" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="34" font-weight="700">14</text>
+
+  <rect x="960" y="96" width="208" height="108" rx="16" fill="#0f172a" stroke="#1e293b"/>
+  <text x="982" y="128" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">Overstock Risk</text>
+  <text x="982" y="176" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="34" font-weight="700">7</text>
+
+  <!-- Main Demand Chart -->
+  <rect x="252" y="226" width="584" height="270" rx="18" fill="#0f172a" stroke="#1e293b"/>
+  <text x="280" y="264" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Hyperlocal Demand Projection</text>
+  <text x="280" y="288" fill="#64748b" font-family="system-ui, sans-serif" font-size="13">Historical sales + seasonal uplift curve</text>
+
+  <!-- Grid lines -->
+  <line x1="280" y1="330" x2="808" y2="330" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="280" y1="380" x2="808" y2="380" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="280" y1="430" x2="808" y2="430" stroke="#1e293b" stroke-dasharray="4 4"/>
+
+  <path d="M280 430 C340 410, 380 365, 440 375 C500 385, 540 320, 600 338 C660 356, 710 295, 808 308 L808 462 L280 462 Z" fill="url(#areaGrad)"/>
+  <path d="M280 430 C340 410, 380 365, 440 375 C500 385, 540 320, 600 338 C660 356, 710 295, 808 308" fill="none" stroke="url(#lineGrad)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="600" cy="338" r="6" fill="#8b5cf6" stroke="#f8fafc" stroke-width="2"/>
+  <circle cx="808" cy="308" r="6" fill="#10b981" stroke="#f8fafc" stroke-width="2"/>
+
+  <!-- Right Panel: Inventory Signals -->
+  <rect x="856" y="226" width="312" height="270" rx="18" fill="#0f172a" stroke="#1e293b"/>
+  <text x="882" y="264" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Stock Signals</text>
+
+  <text x="882" y="308" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Dairy &amp; Staples</text>
+  <text x="1104" y="308" fill="#34d399" font-family="monospace" font-size="13">Optimal</text>
+  <rect x="882" y="320" width="260" height="10" rx="5" fill="#1e293b"/>
+  <rect x="882" y="320" width="215" height="10" rx="5" fill="#10b981"/>
+
+  <text x="882" y="370" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Beverages Pack</text>
+  <text x="1090" y="370" fill="#fbbf24" font-family="monospace" font-size="13">Low Stock</text>
+  <rect x="882" y="382" width="260" height="10" rx="5" fill="#1e293b"/>
+  <rect x="882" y="382" width="76" height="10" rx="5" fill="#f59e0b"/>
+
+  <text x="882" y="432" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Festival Snacks</text>
+  <text x="1090" y="432" fill="#60a5fa" font-family="monospace" font-size="13">Overstock</text>
+  <rect x="882" y="444" width="260" height="10" rx="5" fill="#1e293b"/>
+  <rect x="882" y="444" width="246" height="10" rx="5" fill="#3b82f6"/>
+
+  <!-- Bottom Cards -->
+  <rect x="252" y="518" width="292" height="124" rx="16" fill="#0f172a" stroke="#1e293b"/>
+  <text x="276" y="552" fill="#64748b" font-family="monospace" font-size="12">SKU-104 · RESTORE</text>
+  <text x="276" y="582" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Whole Milk 500ml</text>
+  <rect x="276" y="598" width="116" height="26" rx="8" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-opacity="0.4"/>
+  <text x="292" y="615" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Restock +35</text>
+
+  <rect x="564" y="518" width="292" height="124" rx="16" fill="#0f172a" stroke="#1e293b"/>
+  <text x="588" y="552" fill="#64748b" font-family="monospace" font-size="12">SKU-219 · SEASONAL</text>
+  <text x="588" y="582" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Cold Coffee 250ml</text>
+  <rect x="588" y="598" width="124" height="26" rx="8" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.4"/>
+  <text x="604" y="615" fill="#34d399" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Peak Demand</text>
+
+  <rect x="876" y="518" width="292" height="124" rx="16" fill="#0f172a" stroke="#1e293b"/>
+  <text x="900" y="552" fill="#64748b" font-family="monospace" font-size="12">SKU-382 · HOLD</text>
+  <text x="900" y="582" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Dry Grains 1kg</text>
+  <rect x="900" y="598" width="118" height="26" rx="8" fill="#3b82f6" fill-opacity="0.16" stroke="#3b82f6" stroke-opacity="0.4"/>
+  <text x="918" y="615" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Balanced</text>
+</svg>
