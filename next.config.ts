@@ -7,13 +7,13 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
-  ...(process.platform === "win32"
-    ? {
-        experimental: {
-          turbopackPluginRuntimeStrategy: "forceWorkerThreads",
-        },
-      }
-    : {}),
+  // ...(process.platform === "win32"
+  //   ? {
+  //       experimental: {
+  //         turbopackPluginRuntimeStrategy: "forceWorkerThreads",
+  //       },
+  //     }
+  //   : {}),
   turbopack: {
     rules: {
       "*.css": {
