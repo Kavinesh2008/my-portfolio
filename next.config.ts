@@ -1,19 +1,18 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   images: {
     dangerouslyAllowSVG: true,
   },
   cacheComponents: true,
   partialPrefetching: true,
-  // ...(process.platform === "win32"
-  //   ? {
-  //       experimental: {
-  //         turbopackPluginRuntimeStrategy: "forceWorkerThreads",
-  //       },
-  //     }
-  //   : {}),
+  ...(process.platform === "win32"
+    ? {
+        experimental: {
+          turbopackPluginRuntimeStrategy: "forceWorkerThreads",
+        },
+      }
+    : {}),
   turbopack: {
     rules: {
       "*.css": {
